@@ -769,17 +769,8 @@ GitHub: [@oishee17](https://github.com/oishee17)
 <p align="center">
   <b>LINKUP – Connect. Collaborate. Grow.</b>
   <br/>
-  Building meaningful professional connecti
+  Building meaningful professional connections, one interaction at a time. 🚀
 
 https://github.com/user-attachments/assets/fbb583b1-a481-451d-b8ed-4bd3a9c5b351
 
-
-
-https://github.com/user-attachments/assets/c7e424e1-3d61-476f-8e9b-d187edc495f6
-
-
-
-https://github.com/user-attachments/assets/4b7ff687-ebcf-414f-8436-637aa5c40ea1
-
-ons, one interaction at a time. 🚀
 </p>
