@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "description": "LINKUP - Connect. Collaborate. Grow. A full-stack professional networking platform.",
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "install:all": "npm install && npm --prefix server install && npm --prefix client install",
     "dev": "concurrently -n server,client -c blue,green \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
