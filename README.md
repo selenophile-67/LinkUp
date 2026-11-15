@@ -3,15 +3,6 @@
 https://github.com/user-attachments/assets/c226459f-b2bc-4a83-8bd3-900c1979f9ba
 
 
-
-https://github.com/user-attachments/assets/49ba94c4-bb86-4e76-9f4a-ed811c1dc769
-
-
-
-https://github.com/user-attachments/assets/9c29f5d5-d0ca-447b-8074-b3817b424594
-
-
-
 # 🔗 LINKUP – Professional Networking Platform
 
 ### Connect. Collaborate. Grow.
