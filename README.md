@@ -1,3 +1,17 @@
+
+
+https://github.com/user-attachments/assets/c226459f-b2bc-4a83-8bd3-900c1979f9ba
+
+
+
+https://github.com/user-attachments/assets/49ba94c4-bb86-4e76-9f4a-ed811c1dc769
+
+
+
+https://github.com/user-attachments/assets/9c29f5d5-d0ca-447b-8074-b3817b424594
+
+
+
 # 🔗 LINKUP – Professional Networking Platform
 
 ### Connect. Collaborate. Grow.
@@ -755,5 +769,17 @@ GitHub: [@oishee17](https://github.com/oishee17)
 <p align="center">
   <b>LINKUP – Connect. Collaborate. Grow.</b>
   <br/>
-  Building meaningful professional connections, one interaction at a time. 🚀
+  Building meaningful professional connecti
+
+https://github.com/user-attachments/assets/fbb583b1-a481-451d-b8ed-4bd3a9c5b351
+
+
+
+https://github.com/user-attachments/assets/c7e424e1-3d61-476f-8e9b-d187edc495f6
+
+
+
+https://github.com/user-attachments/assets/4b7ff687-ebcf-414f-8436-637aa5c40ea1
+
+ons, one interaction at a time. 🚀
 </p>
