@@ -626,6 +626,21 @@ Testing areas include:
 
 ---
 
+## ☁️ Deployment
+
+The repository includes a [Render Blueprint](render.yaml) that builds the React client and runs the Express API as a single HTTPS service. Express serves the built SPA, so the frontend and API share one origin and authentication cookies work without extra CORS configuration.
+
+1. Create a free **M0** cluster on [MongoDB Atlas](https://www.mongodb.com/cloud/atlas/register), add a database user, and allow access from `0.0.0.0/0` under Network Access.
+2. Copy the `mongodb+srv://…` connection string and replace `<password>` with the database user's password.
+3. Seed the database once from your machine: set `MONGODB_URI` in `.env` to the Atlas string, then run `npm run seed`. This creates the demo accounts, companies, posts, and seed images. Never seed over a database containing real data.
+4. In [Render](https://render.com), choose **New → Blueprint**, connect this repository, and apply `render.yaml`.
+5. Enter the Atlas connection string as `MONGODB_URI`. Render generates `JWT_SECRET` automatically.
+6. After the first deploy, set `CLIENT_URL` to the public `https://…onrender.com` URL and redeploy so email links and CORS match the public origin.
+
+Render's free filesystem is ephemeral: the committed `seed-*` images ship with every deploy, but files uploaded by users are cleared when the service restarts. For persistent uploads, mount a Render disk or move uploads to object storage. Any Node host behind HTTPS works the same way: set `NODE_ENV=production`, `JWT_SECRET`, `CLIENT_URL` and `MONGODB_URI`, run `npm run build`, then `npm start`.
+
+---
+
 ## 🛣️ Development Roadmap
 
 The project is intended to evolve through the following development phases.
